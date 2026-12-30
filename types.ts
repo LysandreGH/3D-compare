@@ -115,11 +115,11 @@ export interface TranslationStrings {
     eventsTag: string;
     eventsTitle: string;
     eventsDeals: string;
-    blackFridayTag?: string;
-    blackFridayDiscount?: string;
-    blackFridayTitle?: string;
-    blackFridayDesc?: string;
-    blackFridayBtn?: string;
+    newYearTag?: string;
+    newYearDiscount?: string;
+    newYearTitle?: string;
+    newYearDesc?: string;
+    newYearBtn?: string;
     anycubicTag?: string;
     anycubicDiscount?: string;
     anycubicTitle?: string;
